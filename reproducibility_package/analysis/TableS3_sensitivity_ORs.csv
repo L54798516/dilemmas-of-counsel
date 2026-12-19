@@ -1,0 +1,8 @@
+specification,n,counsel_OR,counsel_lo,counsel_hi,persuasion_OR,persuasion_lo,persuasion_hi,replies_OR,replies_lo,replies_hi
+baseline,3061,3.12,2.51,3.87,3.56,2.63,4.82,4.21,2.96,5.98
+matched source subset,3032,3.16,2.55,3.93,3.62,2.67,4.89,4.06,2.85,5.77
+source fixed effects,3032,3.38,2.69,4.25,3.55,2.57,4.9,3.83,2.64,5.56
+ruler addressees,2456,3.17,2.47,4.08,3.12,2.2,4.41,4.34,2.97,6.33
+exclude partial acceptance,3017,3.2,2.57,3.99,3.65,2.68,4.98,4.84,3.33,7.04
+full or partial accepted = 1,3061,3.16,2.53,3.94,3.6,2.64,4.9,4.87,3.35,7.08
+exact deduplication,3060,3.12,2.51,3.87,3.56,2.63,4.82,4.2,2.95,5.97
